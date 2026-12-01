@@ -1,10 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17">
-  <img src="https://img.shields.io/badge/CMake-build-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
-  <img src="https://img.shields.io/badge/Metaheur%C3%ADsticas-PAR-7c3aed?style=for-the-badge" alt="Metaheurísticas">
-  <img src="https://img.shields.io/badge/UGR-Inform%C3%A1tica%20y%20Mates-b91c1c?style=for-the-badge" alt="UGR">
-</p>
-
 <h1 align="center">🧬 Metaheurísticas · UGR</h1>
 
 <p align="center">
@@ -84,7 +77,3 @@ software/
 ├── datos/        # datasets Zoo, Glass, Bupa y sus restricciones
 └── results/      # CSV, boxplots y salida de las ejecuciones
 ```
-
-<p align="center">
-  <b>David Segura Sánchez</b> · <a href="https://github.com/dsegura201">@dsegura201</a>
-</p>
