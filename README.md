@@ -31,24 +31,6 @@ Todas las técnicas optimizan la misma función objetivo (**fitness = distancia 
 
 ---
 
-## 📊 Resultados
-
-Fitness de las 10 ejecuciones por algoritmo (semillas 42–51) en Zoo 15 %, Zoo 30 %, Glass 15 % y Bupa 15 %. Cuanto más abajo, mejor.
-
-<p align="center">
-  <img src="assets/boxplots_comparativa.png" alt="Boxplots comparando todos los algoritmos" width="100%">
-</p>
-
-Fitness medio (Zoo 15 %):
-
-| Algoritmo | Random | Greedy | BL | AGG-SF | BMB | ILS-BL | ES | ILS-ES |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Fitness** | 1.918 | 1.502 | 1.069 | 1.071 | 1.029 | 1.009 | 0.986 | **0.980** |
-
-Lo que se ve de un vistazo: Greedy mejora mucho a Random, la Búsqueda Local da otro gran salto y las técnicas de trayectorias de la P3 (ES e ILS-ES) afinan el resultado en Zoo y Glass. En Bupa, con `k = 16`, la Búsqueda Local y sus variantes con BL ganan al Enfriamiento Simulado.
-
----
-
 ## 🚀 Cómo compilarlo y ejecutarlo
 
 Cada práctica es un proyecto CMake independiente.
