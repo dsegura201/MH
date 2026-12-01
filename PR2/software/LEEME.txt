@@ -1,0 +1,113 @@
+Práctica 2: Técnicas de Búsqueda basadas en Poblaciones para el Problema de Asignación con Restricciones (PAR)
+
+Estructura del proyecto:
+
+src/
+
+Implementación de los algoritmos y clases principales:
+
+  - Random Search
+  - Greedy
+  - Búsqueda Local (BL)
+  - AGG-UN
+  - AGG-SF
+  - AGE-UN
+  - AGE-SF
+  - AM-All
+  - AM-Rand
+  - AM-Best
+  - Operadores genéticos y meméticos
+  - Definición del problema PAR
+
+inc/
+
+  - Ficheros de cabecera correspondientes a los algoritmos y estructuras del proyecto.
+
+common/
+
+  - Clases y utilidades comunes utilizadas por todos los algoritmos
+  - Representación de soluciones
+  - Interfaces de metaheurísticas
+  - Generación aleatoria
+  - Funciones auxiliares
+
+datos/
+
+  - Zoo
+  - Glass
+  - Bupa
+  - Conjuntos de restricciones al 15% y 30%
+
+results/
+
+  - Tablas CSV
+  - Gráficas boxplot
+  - Fichero resumen de resultados
+
+tools/
+
+  - Herramientas auxiliares incluidas en la plantilla original.
+
+main.cpp
+
+  - Programa principal encargado de ejecutar automáticamente todos los experimentos.
+
+run_all_cases
+
+  - Ejecutable generado tras la compilación.
+
+Makefile
+
+  - Permite compilar el proyecto mediante make.
+
+CMakeLists.txt
+
+  - Configuración del proyecto para compilación mediante CMake.
+
+Compilación:
+
+Para compilar el proyecto:
+
+  mkdir build
+  cd build
+  cmake ..
+  make
+
+Ejecución:
+
+El programa puede ejecutarse desde terminal mediante:
+
+  ./run_all_cases [max_evals] [semilla]
+
+Ejemplo:
+
+  ./run_all_cases 100000 42
+
+Parámetros:
+
+max_evals:
+
+  - Número máximo de evaluaciones de la función objetivo.
+  - Valor por defecto: 100000.
+
+semilla:
+
+  - Semilla base utilizada para el generador pseudoaleatorio.
+  - Valor por defecto: 42.
+
+La ejecución realiza automáticamente los experimentos sobre los seis casos considerados:
+
+  - Zoo 15%
+  - Zoo 30%
+  - Glass 15%
+  - Glass 30%
+  - Bupa 15%
+  - Bupa 30%
+
+Para cada algoritmo se muestran los valores medios obtenidos tras 10 ejecuciones:
+
+  - Fitness
+  - Desviación
+  - Infeasibility
+  - Número de evaluaciones
+  - Tiempo de ejecución

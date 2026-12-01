@@ -1,0 +1,377 @@
+========================================
+Zoo 15%
+Data file: datos/zoo_set.dat
+Constraints file: datos/zoo_set_const_15.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 1.90194 | Dist: 1.56362 | Inf: 61 | Eval: 100000 | Time: 0.799364
+Run 2 (seed=43) | Fit: 1.93049 | Dist: 1.52006 | Inf: 74 | Eval: 100000 | Time: 0.784703
+Run 3 (seed=44) | Fit: 1.92444 | Dist: 1.54175 | Inf: 69 | Eval: 100000 | Time: 0.782376
+Run 4 (seed=45) | Fit: 1.92726 | Dist: 1.58893 | Inf: 61 | Eval: 100000 | Time: 0.782917
+Run 5 (seed=46) | Fit: 1.92609 | Dist: 1.53231 | Inf: 71 | Eval: 100000 | Time: 0.7991
+Run 6 (seed=47) | Fit: 1.8869 | Dist: 1.49311 | Inf: 71 | Eval: 100000 | Time: 0.798508
+Run 7 (seed=48) | Fit: 1.92386 | Dist: 1.63545 | Inf: 52 | Eval: 100000 | Time: 0.793562
+Run 8 (seed=49) | Fit: 1.93865 | Dist: 1.62806 | Inf: 56 | Eval: 100000 | Time: 0.799223
+Run 9 (seed=50) | Fit: 1.8837 | Dist: 1.58975 | Inf: 53 | Eval: 100000 | Time: 0.805842
+Run 10 (seed=51) | Fit: 1.93192 | Dist: 1.5936 | Inf: 61 | Eval: 100000 | Time: 0.795595
+
+>>> MEDIA Random <<<
+Fitness: 1.91753
+Distance: 1.56866
+Infeasibility: 62.9
+Evaluations: 100000
+Time: 0.794119 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 1.48301 | Dist: 1.47746 | Inf: 1 | Eval: 1 | Time: 0.000553958
+Run 2 (seed=43) | Fit: 1.55735 | Dist: 1.53516 | Inf: 4 | Eval: 1 | Time: 0.000535167
+Run 3 (seed=44) | Fit: 1.46247 | Dist: 1.44583 | Inf: 3 | Eval: 1 | Time: 0.000364583
+Run 4 (seed=45) | Fit: 1.48361 | Dist: 1.47252 | Inf: 2 | Eval: 1 | Time: 0.000583292
+Run 5 (seed=46) | Fit: 1.49272 | Dist: 1.48717 | Inf: 1 | Eval: 1 | Time: 0.000465875
+Run 6 (seed=47) | Fit: 1.47151 | Dist: 1.45487 | Inf: 3 | Eval: 1 | Time: 0.000452834
+Run 7 (seed=48) | Fit: 1.50524 | Dist: 1.49415 | Inf: 2 | Eval: 1 | Time: 0.000624791
+Run 8 (seed=49) | Fit: 1.54322 | Dist: 1.52658 | Inf: 3 | Eval: 1 | Time: 0.000450042
+Run 9 (seed=50) | Fit: 1.53182 | Dist: 1.52627 | Inf: 1 | Eval: 1 | Time: 0.000585042
+Run 10 (seed=51) | Fit: 1.48573 | Dist: 1.48019 | Inf: 1 | Eval: 1 | Time: 0.00050475
+
+>>> MEDIA Greedy <<<
+Fitness: 1.50167
+Distance: 1.49002
+Infeasibility: 2.1
+Evaluations: 1
+Time: 0.000512033 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 1.04206 | Dist: 0.764744 | Inf: 50 | Eval: 6085 | Time: 0.0282199
+Run 2 (seed=43) | Fit: 1.06293 | Dist: 0.824437 | Inf: 43 | Eval: 9245 | Time: 0.0417838
+Run 3 (seed=44) | Fit: 1.00931 | Dist: 0.82074 | Inf: 34 | Eval: 5922 | Time: 0.027847
+Run 4 (seed=45) | Fit: 1.06804 | Dist: 0.946017 | Inf: 22 | Eval: 3550 | Time: 0.0170103
+Run 5 (seed=46) | Fit: 1.12612 | Dist: 1.02074 | Inf: 19 | Eval: 5471 | Time: 0.025205
+Run 6 (seed=47) | Fit: 1.04746 | Dist: 0.858889 | Inf: 34 | Eval: 5308 | Time: 0.0249063
+Run 7 (seed=48) | Fit: 1.0209 | Dist: 0.837871 | Inf: 33 | Eval: 5286 | Time: 0.0249329
+Run 8 (seed=49) | Fit: 1.10146 | Dist: 0.951713 | Inf: 27 | Eval: 6579 | Time: 0.030521
+Run 9 (seed=50) | Fit: 1.16437 | Dist: 1.0479 | Inf: 21 | Eval: 4826 | Time: 0.0224297
+Run 10 (seed=51) | Fit: 1.04918 | Dist: 0.899432 | Inf: 27 | Eval: 6794 | Time: 0.0637958
+
+>>> MEDIA LocalSearch <<<
+Fitness: 1.06918
+Distance: 0.897248
+Infeasibility: 31
+Evaluations: 5906.6
+Time: 0.0306652 s
+
+========================================
+Zoo 30%
+Data file: datos/zoo_set.dat
+Constraints file: datos/zoo_set_const_30.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 1.9852 | Dist: 1.48781 | Inf: 193 | Eval: 100000 | Time: 0.83101
+Run 2 (seed=43) | Fit: 1.97382 | Dist: 1.56405 | Inf: 159 | Eval: 100000 | Time: 0.831228
+Run 3 (seed=44) | Fit: 1.98311 | Dist: 1.52695 | Inf: 177 | Eval: 100000 | Time: 0.825919
+Run 4 (seed=45) | Fit: 1.9898 | Dist: 1.54911 | Inf: 171 | Eval: 100000 | Time: 0.828992
+Run 5 (seed=46) | Fit: 1.99671 | Dist: 1.55859 | Inf: 170 | Eval: 100000 | Time: 0.836936
+Run 6 (seed=47) | Fit: 1.97852 | Dist: 1.48371 | Inf: 192 | Eval: 100000 | Time: 0.826473
+Run 7 (seed=48) | Fit: 1.97787 | Dist: 1.53202 | Inf: 173 | Eval: 100000 | Time: 0.826944
+Run 8 (seed=49) | Fit: 1.9811 | Dist: 1.54556 | Inf: 169 | Eval: 100000 | Time: 0.826161
+Run 9 (seed=50) | Fit: 2.00685 | Dist: 1.53523 | Inf: 183 | Eval: 100000 | Time: 0.837941
+Run 10 (seed=51) | Fit: 1.99709 | Dist: 1.47393 | Inf: 203 | Eval: 100000 | Time: 0.833626
+
+>>> MEDIA Random <<<
+Fitness: 1.98701
+Distance: 1.5257
+Infeasibility: 179
+Evaluations: 100000
+Time: 0.830523 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 1.67035 | Dist: 1.56469 | Inf: 41 | Eval: 1 | Time: 0.00073525
+Run 2 (seed=43) | Fit: 1.66982 | Dist: 1.55642 | Inf: 44 | Eval: 1 | Time: 0.000700916
+Run 3 (seed=44) | Fit: 1.69088 | Dist: 1.56975 | Inf: 47 | Eval: 1 | Time: 0.000428375
+Run 4 (seed=45) | Fit: 1.63111 | Dist: 1.52029 | Inf: 43 | Eval: 1 | Time: 0.000532292
+Run 5 (seed=46) | Fit: 1.69598 | Dist: 1.58 | Inf: 45 | Eval: 1 | Time: 0.000689166
+Run 6 (seed=47) | Fit: 1.7366 | Dist: 1.61806 | Inf: 46 | Eval: 1 | Time: 0.000513291
+Run 7 (seed=48) | Fit: 1.61614 | Dist: 1.51564 | Inf: 39 | Eval: 1 | Time: 0.000958125
+Run 8 (seed=49) | Fit: 1.70856 | Dist: 1.58228 | Inf: 49 | Eval: 1 | Time: 0.000423625
+Run 9 (seed=50) | Fit: 1.66255 | Dist: 1.57493 | Inf: 34 | Eval: 1 | Time: 0.000768167
+Run 10 (seed=51) | Fit: 1.72185 | Dist: 1.60845 | Inf: 44 | Eval: 1 | Time: 0.000503583
+
+>>> MEDIA Greedy <<<
+Fitness: 1.68038
+Distance: 1.56905
+Infeasibility: 43.2
+Evaluations: 1
+Time: 0.000625279 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 1.20178 | Dist: 0.923453 | Inf: 108 | Eval: 7194 | Time: 0.0351378
+Run 2 (seed=43) | Fit: 1.23633 | Dist: 0.92707 | Inf: 120 | Eval: 4073 | Time: 0.0206927
+Run 3 (seed=44) | Fit: 1.24713 | Dist: 0.870872 | Inf: 146 | Eval: 8517 | Time: 0.0412582
+Run 4 (seed=45) | Fit: 1.23202 | Dist: 0.956262 | Inf: 107 | Eval: 5807 | Time: 0.0283435
+Run 5 (seed=46) | Fit: 1.19007 | Dist: 0.826698 | Inf: 141 | Eval: 6855 | Time: 0.0332057
+Run 6 (seed=47) | Fit: 1.19666 | Dist: 0.817826 | Inf: 147 | Eval: 6107 | Time: 0.0295287
+Run 7 (seed=48) | Fit: 1.17314 | Dist: 0.809768 | Inf: 141 | Eval: 5881 | Time: 0.0290198
+Run 8 (seed=49) | Fit: 1.19335 | Dist: 0.837703 | Inf: 138 | Eval: 5875 | Time: 0.0286423
+Run 9 (seed=50) | Fit: 1.25324 | Dist: 0.956874 | Inf: 115 | Eval: 4773 | Time: 0.0235529
+Run 10 (seed=51) | Fit: 1.22088 | Dist: 0.939968 | Inf: 109 | Eval: 3928 | Time: 0.0198279
+
+>>> MEDIA LocalSearch <<<
+Fitness: 1.21446
+Distance: 0.886649
+Infeasibility: 127.2
+Evaluations: 5901
+Time: 0.0289209 s
+
+========================================
+Glass 15%
+Data file: datos/glass_set.dat
+Constraints file: datos/glass_set_const_15.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 0.683576 | Dist: 0.435975 | Inf: 374 | Eval: 100000 | Time: 2.63627
+Run 2 (seed=43) | Fit: 0.67968 | Dist: 0.420162 | Inf: 392 | Eval: 100000 | Time: 2.54405
+Run 3 (seed=44) | Fit: 0.685039 | Dist: 0.427507 | Inf: 389 | Eval: 100000 | Time: 2.50903
+Run 4 (seed=45) | Fit: 0.679345 | Dist: 0.43373 | Inf: 371 | Eval: 100000 | Time: 2.49575
+Run 5 (seed=46) | Fit: 0.684206 | Dist: 0.409461 | Inf: 415 | Eval: 100000 | Time: 2.48937
+Run 6 (seed=47) | Fit: 0.679765 | Dist: 0.430178 | Inf: 377 | Eval: 100000 | Time: 2.53259
+Run 7 (seed=48) | Fit: 0.685198 | Dist: 0.423694 | Inf: 395 | Eval: 100000 | Time: 2.52037
+Run 8 (seed=49) | Fit: 0.685201 | Dist: 0.420387 | Inf: 400 | Eval: 100000 | Time: 2.48101
+Run 9 (seed=50) | Fit: 0.681066 | Dist: 0.429492 | Inf: 380 | Eval: 100000 | Time: 2.47216
+Run 10 (seed=51) | Fit: 0.677883 | Dist: 0.432268 | Inf: 371 | Eval: 100000 | Time: 2.54558
+
+>>> MEDIA Random <<<
+Fitness: 0.682096
+Distance: 0.426285
+Infeasibility: 386.4
+Evaluations: 100000
+Time: 2.52262 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 0.471279 | Dist: 0.417654 | Inf: 81 | Eval: 1 | Time: 0.00580208
+Run 2 (seed=43) | Fit: 0.470661 | Dist: 0.412402 | Inf: 88 | Eval: 1 | Time: 0.00403292
+Run 3 (seed=44) | Fit: 0.490537 | Dist: 0.425657 | Inf: 98 | Eval: 1 | Time: 0.00271662
+Run 4 (seed=45) | Fit: 0.49462 | Dist: 0.431065 | Inf: 96 | Eval: 1 | Time: 0.00273192
+Run 5 (seed=46) | Fit: 0.493946 | Dist: 0.43039 | Inf: 96 | Eval: 1 | Time: 0.00442692
+Run 6 (seed=47) | Fit: 0.47279 | Dist: 0.409897 | Inf: 95 | Eval: 1 | Time: 0.004983
+Run 7 (seed=48) | Fit: 0.477483 | Dist: 0.415252 | Inf: 94 | Eval: 1 | Time: 0.003405
+Run 8 (seed=49) | Fit: 0.478374 | Dist: 0.416805 | Inf: 93 | Eval: 1 | Time: 0.00323771
+Run 9 (seed=50) | Fit: 0.467999 | Dist: 0.412388 | Inf: 84 | Eval: 1 | Time: 0.00404279
+Run 10 (seed=51) | Fit: 0.484927 | Dist: 0.423358 | Inf: 93 | Eval: 1 | Time: 0.00414146
+
+>>> MEDIA Greedy <<<
+Fitness: 0.480261
+Distance: 0.419487
+Infeasibility: 91.8
+Evaluations: 1
+Time: 0.00395204 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 0.390714 | Dist: 0.296705 | Inf: 142 | Eval: 20398 | Time: 0.415648
+Run 2 (seed=43) | Fit: 0.401252 | Dist: 0.303271 | Inf: 148 | Eval: 17736 | Time: 0.358985
+Run 3 (seed=44) | Fit: 0.402938 | Dist: 0.301647 | Inf: 153 | Eval: 14957 | Time: 0.337892
+Run 4 (seed=45) | Fit: 0.404462 | Dist: 0.294564 | Inf: 166 | Eval: 22824 | Time: 0.456248
+Run 5 (seed=46) | Fit: 0.40927 | Dist: 0.314599 | Inf: 143 | Eval: 23039 | Time: 0.474274
+Run 6 (seed=47) | Fit: 0.402395 | Dist: 0.311034 | Inf: 138 | Eval: 27820 | Time: 0.592036
+Run 7 (seed=48) | Fit: 0.402642 | Dist: 0.298702 | Inf: 157 | Eval: 15148 | Time: 0.311486
+Run 8 (seed=49) | Fit: 0.400243 | Dist: 0.292993 | Inf: 162 | Eval: 14338 | Time: 0.287594
+Run 9 (seed=50) | Fit: 0.404114 | Dist: 0.306795 | Inf: 147 | Eval: 11524 | Time: 0.226941
+Run 10 (seed=51) | Fit: 0.419136 | Dist: 0.323141 | Inf: 145 | Eval: 12737 | Time: 0.261884
+
+>>> MEDIA LocalSearch <<<
+Fitness: 0.403717
+Distance: 0.304345
+Infeasibility: 150.1
+Evaluations: 18052.1
+Time: 0.372299 s
+
+========================================
+Glass 30%
+Data file: datos/glass_set.dat
+Constraints file: datos/glass_set_const_30.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 0.693486 | Dist: 0.414077 | Inf: 872 | Eval: 100000 | Time: 3.91173
+Run 2 (seed=43) | Fit: 0.697621 | Dist: 0.420455 | Inf: 865 | Eval: 100000 | Time: 3.95169
+Run 3 (seed=44) | Fit: 0.698157 | Dist: 0.433487 | Inf: 826 | Eval: 100000 | Time: 3.90675
+Run 4 (seed=45) | Fit: 0.697074 | Dist: 0.425676 | Inf: 847 | Eval: 100000 | Time: 3.92703
+Run 5 (seed=46) | Fit: 0.692154 | Dist: 0.418192 | Inf: 855 | Eval: 100000 | Time: 3.92099
+Run 6 (seed=47) | Fit: 0.701009 | Dist: 0.411666 | Inf: 903 | Eval: 100000 | Time: 3.94345
+Run 7 (seed=48) | Fit: 0.699615 | Dist: 0.434304 | Inf: 828 | Eval: 100000 | Time: 3.93644
+Run 8 (seed=49) | Fit: 0.696901 | Dist: 0.42326 | Inf: 854 | Eval: 100000 | Time: 3.87238
+Run 9 (seed=50) | Fit: 0.697619 | Dist: 0.409879 | Inf: 898 | Eval: 100000 | Time: 3.86591
+Run 10 (seed=51) | Fit: 0.694502 | Dist: 0.41317 | Inf: 878 | Eval: 100000 | Time: 4.01113
+
+>>> MEDIA Random <<<
+Fitness: 0.696814
+Distance: 0.420417
+Infeasibility: 862.6
+Evaluations: 100000
+Time: 3.92475 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 0.564742 | Dist: 0.430485 | Inf: 419 | Eval: 1 | Time: 0.003849
+Run 2 (seed=43) | Fit: 0.546101 | Dist: 0.421136 | Inf: 390 | Eval: 1 | Time: 0.00505896
+Run 3 (seed=44) | Fit: 0.561892 | Dist: 0.427955 | Inf: 418 | Eval: 1 | Time: 0.00434329
+Run 4 (seed=45) | Fit: 0.55104 | Dist: 0.421269 | Inf: 405 | Eval: 1 | Time: 0.00631362
+Run 5 (seed=46) | Fit: 0.567569 | Dist: 0.433312 | Inf: 419 | Eval: 1 | Time: 0.00385979
+Run 6 (seed=47) | Fit: 0.557637 | Dist: 0.428507 | Inf: 403 | Eval: 1 | Time: 0.00644296
+Run 7 (seed=48) | Fit: 0.548124 | Dist: 0.421237 | Inf: 396 | Eval: 1 | Time: 0.00443883
+Run 8 (seed=49) | Fit: 0.563298 | Dist: 0.425516 | Inf: 430 | Eval: 1 | Time: 0.00260037
+Run 9 (seed=50) | Fit: 0.567665 | Dist: 0.429883 | Inf: 430 | Eval: 1 | Time: 0.00239154
+Run 10 (seed=51) | Fit: 0.558505 | Dist: 0.42649 | Inf: 412 | Eval: 1 | Time: 0.00308713
+
+>>> MEDIA Greedy <<<
+Fitness: 0.558657
+Distance: 0.426579
+Infeasibility: 412.2
+Evaluations: 1
+Time: 0.00423855 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 0.467689 | Dist: 0.293699 | Inf: 543 | Eval: 18975 | Time: 0.743549
+Run 2 (seed=43) | Fit: 0.463388 | Dist: 0.289719 | Inf: 542 | Eval: 22000 | Time: 0.753539
+Run 3 (seed=44) | Fit: 0.467157 | Dist: 0.285477 | Inf: 567 | Eval: 16072 | Time: 0.561966
+Run 4 (seed=45) | Fit: 0.465844 | Dist: 0.290893 | Inf: 546 | Eval: 24526 | Time: 0.848005
+Run 5 (seed=46) | Fit: 0.466622 | Dist: 0.285583 | Inf: 565 | Eval: 16482 | Time: 0.561813
+Run 6 (seed=47) | Fit: 0.463194 | Dist: 0.283437 | Inf: 561 | Eval: 20453 | Time: 0.722126
+Run 7 (seed=48) | Fit: 0.470194 | Dist: 0.282106 | Inf: 587 | Eval: 12648 | Time: 0.47245
+Run 8 (seed=49) | Fit: 0.465874 | Dist: 0.279388 | Inf: 582 | Eval: 29987 | Time: 1.01371
+Run 9 (seed=50) | Fit: 0.467377 | Dist: 0.294669 | Inf: 539 | Eval: 24055 | Time: 0.834356
+Run 10 (seed=51) | Fit: 0.469715 | Dist: 0.285472 | Inf: 575 | Eval: 14413 | Time: 0.533526
+
+>>> MEDIA LocalSearch <<<
+Fitness: 0.466705
+Distance: 0.287044
+Infeasibility: 560.7
+Evaluations: 19961.1
+Time: 0.704504 s
+
+========================================
+Bupa 15%
+Data file: datos/bupa_set.dat
+Constraints file: datos/bupa_set_const_15.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 0.326388 | Dist: 0.242674 | Inf: 476 | Eval: 100000 | Time: 8.71177
+Run 2 (seed=43) | Fit: 0.326797 | Dist: 0.248008 | Inf: 448 | Eval: 100000 | Time: 8.71123
+Run 3 (seed=44) | Fit: 0.32961 | Dist: 0.247127 | Inf: 469 | Eval: 100000 | Time: 8.75285
+Run 4 (seed=45) | Fit: 0.328028 | Dist: 0.248183 | Inf: 454 | Eval: 100000 | Time: 9.20374
+Run 5 (seed=46) | Fit: 0.325366 | Dist: 0.246225 | Inf: 450 | Eval: 100000 | Time: 8.96594
+Run 6 (seed=47) | Fit: 0.329052 | Dist: 0.250262 | Inf: 448 | Eval: 100000 | Time: 8.7841
+Run 7 (seed=48) | Fit: 0.329612 | Dist: 0.246602 | Inf: 472 | Eval: 100000 | Time: 9.03225
+Run 8 (seed=49) | Fit: 0.330365 | Dist: 0.251048 | Inf: 451 | Eval: 100000 | Time: 8.97865
+Run 9 (seed=50) | Fit: 0.327803 | Dist: 0.250773 | Inf: 438 | Eval: 100000 | Time: 8.92312
+Run 10 (seed=51) | Fit: 0.329458 | Dist: 0.251372 | Inf: 444 | Eval: 100000 | Time: 8.96338
+
+>>> MEDIA Random <<<
+Fitness: 0.328248
+Distance: 0.248227
+Infeasibility: 455
+Evaluations: 100000
+Time: 8.9027 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 0.240508 | Dist: 0.239277 | Inf: 7 | Eval: 1 | Time: 0.0165612
+Run 2 (seed=43) | Fit: 0.236192 | Dist: 0.234961 | Inf: 7 | Eval: 1 | Time: 0.0175692
+Run 3 (seed=44) | Fit: 0.235664 | Dist: 0.234609 | Inf: 6 | Eval: 1 | Time: 0.0166005
+Run 4 (seed=45) | Fit: 0.24353 | Dist: 0.242299 | Inf: 7 | Eval: 1 | Time: 0.0186057
+Run 5 (seed=46) | Fit: 0.236292 | Dist: 0.235412 | Inf: 5 | Eval: 1 | Time: 0.0181742
+Run 6 (seed=47) | Fit: 0.240441 | Dist: 0.238331 | Inf: 12 | Eval: 1 | Time: 0.0181104
+Run 7 (seed=48) | Fit: 0.242471 | Dist: 0.240888 | Inf: 9 | Eval: 1 | Time: 0.0125832
+Run 8 (seed=49) | Fit: 0.242211 | Dist: 0.240628 | Inf: 9 | Eval: 1 | Time: 0.0108166
+Run 9 (seed=50) | Fit: 0.240049 | Dist: 0.238818 | Inf: 7 | Eval: 1 | Time: 0.0164205
+Run 10 (seed=51) | Fit: 0.240046 | Dist: 0.238815 | Inf: 7 | Eval: 1 | Time: 0.0162566
+
+>>> MEDIA Greedy <<<
+Fitness: 0.23974
+Distance: 0.238404
+Infeasibility: 7.6
+Evaluations: 1
+Time: 0.0161698 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 0.167455 | Dist: 0.139492 | Inf: 159 | Eval: 100000 | Time: 8.30715
+Run 2 (seed=43) | Fit: 0.170719 | Dist: 0.141701 | Inf: 165 | Eval: 100000 | Time: 8.42226
+Run 3 (seed=44) | Fit: 0.172834 | Dist: 0.146102 | Inf: 152 | Eval: 87217 | Time: 7.28097
+Run 4 (seed=45) | Fit: 0.168729 | Dist: 0.138304 | Inf: 173 | Eval: 100000 | Time: 8.28769
+Run 5 (seed=46) | Fit: 0.173448 | Dist: 0.14654 | Inf: 153 | Eval: 77339 | Time: 6.42272
+Run 6 (seed=47) | Fit: 0.169041 | Dist: 0.140199 | Inf: 164 | Eval: 68602 | Time: 5.58536
+Run 7 (seed=48) | Fit: 0.172421 | Dist: 0.147799 | Inf: 140 | Eval: 84854 | Time: 6.93701
+Run 8 (seed=49) | Fit: 0.175579 | Dist: 0.147792 | Inf: 158 | Eval: 100000 | Time: 7.9876
+Run 9 (seed=50) | Fit: 0.169179 | Dist: 0.146843 | Inf: 127 | Eval: 76653 | Time: 6.12137
+Run 10 (seed=51) | Fit: 0.171933 | Dist: 0.145025 | Inf: 153 | Eval: 100000 | Time: 8.02122
+
+>>> MEDIA LocalSearch <<<
+Fitness: 0.171134
+Distance: 0.14398
+Infeasibility: 154.4
+Evaluations: 89466.5
+Time: 7.33733 s
+
+========================================
+Bupa 30%
+Data file: datos/bupa_set.dat
+Constraints file: datos/bupa_set_const_30.dat
+Base seed: 42
+========================================
+---- Random ----
+Run 1 (seed=42) | Fit: 0.33308 | Dist: 0.245499 | Inf: 1016 | Eval: 100000 | Time: 13.6165
+Run 2 (seed=43) | Fit: 0.333172 | Dist: 0.247057 | Inf: 999 | Eval: 100000 | Time: 13.5518
+Run 3 (seed=44) | Fit: 0.334296 | Dist: 0.249387 | Inf: 985 | Eval: 100000 | Time: 13.8277
+Run 4 (seed=45) | Fit: 0.33214 | Dist: 0.244214 | Inf: 1020 | Eval: 100000 | Time: 13.5899
+Run 5 (seed=46) | Fit: 0.333336 | Dist: 0.24541 | Inf: 1020 | Eval: 100000 | Time: 13.7473
+Run 6 (seed=47) | Fit: 0.334018 | Dist: 0.248334 | Inf: 994 | Eval: 100000 | Time: 13.7885
+Run 7 (seed=48) | Fit: 0.333116 | Dist: 0.247259 | Inf: 996 | Eval: 100000 | Time: 13.707
+Run 8 (seed=49) | Fit: 0.332272 | Dist: 0.247449 | Inf: 984 | Eval: 100000 | Time: 13.5363
+Run 9 (seed=50) | Fit: 0.334595 | Dist: 0.246324 | Inf: 1024 | Eval: 100000 | Time: 13.5008
+Run 10 (seed=51) | Fit: 0.334078 | Dist: 0.245549 | Inf: 1027 | Eval: 100000 | Time: 13.5101
+
+>>> MEDIA Random <<<
+Fitness: 0.33341
+Distance: 0.246648
+Infeasibility: 1006.5
+Evaluations: 100000
+Time: 13.6376 s
+
+---- Greedy ----
+Run 1 (seed=42) | Fit: 0.267468 | Dist: 0.24859 | Inf: 219 | Eval: 1 | Time: 0.0196037
+Run 2 (seed=43) | Fit: 0.267352 | Dist: 0.247094 | Inf: 235 | Eval: 1 | Time: 0.0175158
+Run 3 (seed=44) | Fit: 0.267624 | Dist: 0.248056 | Inf: 227 | Eval: 1 | Time: 0.0238109
+Run 4 (seed=45) | Fit: 0.270116 | Dist: 0.25072 | Inf: 225 | Eval: 1 | Time: 0.0195612
+Run 5 (seed=46) | Fit: 0.269882 | Dist: 0.250142 | Inf: 229 | Eval: 1 | Time: 0.0312101
+Run 6 (seed=47) | Fit: 0.268379 | Dist: 0.248811 | Inf: 227 | Eval: 1 | Time: 0.0174956
+Run 7 (seed=48) | Fit: 0.267947 | Dist: 0.248293 | Inf: 228 | Eval: 1 | Time: 0.0294597
+Run 8 (seed=49) | Fit: 0.265296 | Dist: 0.2459 | Inf: 225 | Eval: 1 | Time: 0.0291125
+Run 9 (seed=50) | Fit: 0.263977 | Dist: 0.243547 | Inf: 237 | Eval: 1 | Time: 0.027209
+Run 10 (seed=51) | Fit: 0.262642 | Dist: 0.243333 | Inf: 224 | Eval: 1 | Time: 0.0309758
+
+>>> MEDIA Greedy <<<
+Fitness: 0.267068
+Distance: 0.247449
+Infeasibility: 227.6
+Evaluations: 1
+Time: 0.0245954 s
+
+---- LocalSearch ----
+Run 1 (seed=42) | Fit: 0.197742 | Dist: 0.139297 | Inf: 678 | Eval: 77396 | Time: 9.846
+Run 2 (seed=43) | Fit: 0.198119 | Dist: 0.144071 | Inf: 627 | Eval: 100000 | Time: 12.6321
+Run 3 (seed=44) | Fit: 0.196123 | Dist: 0.142333 | Inf: 624 | Eval: 93313 | Time: 11.77
+Run 4 (seed=45) | Fit: 0.197631 | Dist: 0.141686 | Inf: 649 | Eval: 82898 | Time: 10.3979
+Run 5 (seed=46) | Fit: 0.198449 | Dist: 0.145607 | Inf: 613 | Eval: 67118 | Time: 8.5273
+Run 6 (seed=47) | Fit: 0.198023 | Dist: 0.144319 | Inf: 623 | Eval: 100000 | Time: 12.5872
+Run 7 (seed=48) | Fit: 0.198025 | Dist: 0.143804 | Inf: 629 | Eval: 67534 | Time: 8.561
+Run 8 (seed=49) | Fit: 0.200315 | Dist: 0.147129 | Inf: 617 | Eval: 79485 | Time: 10.1574
+Run 9 (seed=50) | Fit: 0.196321 | Dist: 0.137359 | Inf: 684 | Eval: 80576 | Time: 10.1581
+Run 10 (seed=51) | Fit: 0.196374 | Dist: 0.139826 | Inf: 656 | Eval: 100000 | Time: 12.6028
+
+>>> MEDIA LocalSearch <<<
+Fitness: 0.197712
+Distance: 0.142543
+Infeasibility: 640
+Evaluations: 84832
+Time: 10.724 s

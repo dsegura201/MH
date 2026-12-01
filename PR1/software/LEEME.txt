@@ -1,0 +1,49 @@
+Práctica PAR - Metaheurísticas
+
+Este directorio contiene la implementación de los algoritmos desarrollados en la práctica. 
+La estructura del proyecto sigue la plantilla proporcionada en la asignatura.
+
+Estructura del proyecto:
+
+- src/:
+  Implementación de los algoritmos principales:
+  - Random Search
+  - Greedy
+  - Búsqueda Local (BL)
+
+- Se incluye también el fichero main.cpp.
+
+- inc/:
+  Ficheros de cabecera asociados a los algoritmos y al problema.
+
+- common/:
+  Clases y utilidades generales.
+
+- datos/:
+  Ficheros de entrada de los datasets utilizados en los experimentos.
+
+- results/:
+  Contiene los resultados obtenidos durante las ejecuciones, incluyendo ficheros CSV y representaciones gráficas.
+
+- run_all_cases:
+  Ejecutable generado tras la compilación.
+
+- Makefile:
+  Permite compilar el proyecto.
+
+- CMakeLists.txt:
+  Fichero de configuración para la compilación mediante CMake.
+
+Ejecución:
+
+El programa se ejecuta desde terminal mediante:
+
+    ./run_all_cases [max_evals] [semilla]
+
+Ejemplo:
+
+    ./run_all_cases 100000 42
+
+donde:
+- max_evals: número máximo de evaluaciones (por defecto 100000)
+- semilla: semilla base para el generador aleatorio (por defecto 42)

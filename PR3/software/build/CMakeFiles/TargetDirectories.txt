@@ -1,0 +1,3 @@
+/Users/davidsegura/Desktop/software/build/CMakeFiles/run_all_cases.dir
+/Users/davidsegura/Desktop/software/build/CMakeFiles/edit_cache.dir
+/Users/davidsegura/Desktop/software/build/CMakeFiles/rebuild_cache.dir
